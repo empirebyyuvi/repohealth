@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+.markdown-body h1 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  font-weight: 700;
+  margin: 1.5rem 0 0.75rem 0;
+  letter-spacing: -0.01em;
+}
+.markdown-body h2 {
+  font-size: 1.375rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 1.5rem 0 0.75rem 0;
+}
+.markdown-body h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.5rem 0;
+}
+.markdown-body h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1rem 0 0.5rem 0;
+}
+.markdown-body p {
+  line-height: 1.6;
+  margin: 0.75rem 0;
+}
+.markdown-body a {
+  color: #818cf8;
+  text-decoration: underline;
+}
+.markdown-body code {
+  font-size: 0.875em;
+  color: #e2e8f0;
+  background: #1e293b;
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.markdown-body pre {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+.markdown-body pre code {
+  background: transparent;
+  padding: 0;
+  color: #cbd5e1;
+  font-size: 0.9em;
+}
+.markdown-body img {
+  border-radius: 6px;
+  border: 1px solid #334155;
+  margin: 0.75rem 0;
+}
+.markdown-body hr {
+  border: none;
+  border-top: 1px solid #334155;
+  margin: 1.5rem 0;
+}
+.markdown-body blockquote {
+  border-left: 3px solid #818cf8;
+  padding-left: 1rem;
+  color: #94a3b8;
+  margin: 1rem 0;
+}
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.75rem 0 0.75rem 1.5rem;
+  line-height: 1.6;
+}
+.markdown-body li {
+  margin: 0.35rem 0;
+}
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid #334155;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.markdown-body th {
+  background: #1e293b;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+.markdown-body tr:nth-child(even) td {
+  background: #0f172a;
+}
+
